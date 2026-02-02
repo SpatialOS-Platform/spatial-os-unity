@@ -1,0 +1,23 @@
+{
+    "name": "com.spatialos.sdk",
+    "version": "1.0.0",
+    "displayName": "Spatial OS SDK",
+    "description": "Official SDK for connecting Unity applications to the Spatial OS infrastructure.",
+    "unity": "2021.3",
+    "documentationUrl": "https://github.com/your-org/spatial-os",
+    "changelogUrl": "https://github.com/your-org/spatial-os/releases",
+    "licensesUrl": "https://github.com/your-org/spatial-os/blob/main/LICENSE",
+    "keywords": [
+        "spatial",
+        "anchor",
+        "calibration",
+        "ar",
+        "vr",
+        "mixed reality"
+    ],
+    "author": {
+        "name": "Spatial OS Team",
+        "email": "dev@spatial.io",
+        "url": "https://spatial.io"
+    }
+}
